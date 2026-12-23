@@ -1,3 +1,4 @@
+Groovy
 plugins {
 	id 'net.fabricmc.fabric-loom' version "${loom_version}"
 	id 'maven-publish'
@@ -15,7 +16,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"modid" {
+		"extrasmap" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}
